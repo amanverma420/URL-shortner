@@ -32,8 +32,12 @@ export const useFetchMyShortUrls = (token, onError) => {
 export const useFetchTotalClicks = (token, onError) => {
     return useQuery("url-totalclick",
          async () => {
+            const currentDate = new Date();
+            const nextYear = currentDate.getFullYear() + 1;
+            const startDate = "2020-01-01";
+            const endDate = `${nextYear}-12-31`;
             return await api.get(
-                "/api/urls/totalClicks?startDate=2024-01-01&endDate=2025-12-31",
+                `/api/urls/totalClicks?startDate=${startDate}&endDate=${endDate}`,
             {
                 headers: {
                     "Content-Type": "application/json",
