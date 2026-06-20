@@ -29,6 +29,32 @@ graph TD
 
 ---
 
+## 📸 Application Screenshots
+
+Here is a visual walk-through of the application features:
+
+### 1. Landing Page
+A modern, beautifully designed landing page with a call-to-action to manage links.
+![Landing Page](images/landing_page.png)
+
+### 2. User Registration
+Secure registration form with standard email validation.
+![Register Page](images/register_page.png)
+
+### 3. User Login
+Secure authentication using JWT.
+![Login Page](images/login_page.png)
+
+### 4. Interactive Dashboard
+Dashboard showing the list of shortened URLs created by the authenticated user, with custom copy & analytics triggers.
+![Dashboard View](images/dashboard_with_url.png)
+
+### 5. URL Analytics (Interactive Chart)
+In-depth analytics for each shortened link, displaying traffic volume over time in an interactive Chart.js bar graph.
+![Analytics View](images/analytics_view.png)
+
+---
+
 ## 🛠️ Technology Stack
 
 ### Backend
